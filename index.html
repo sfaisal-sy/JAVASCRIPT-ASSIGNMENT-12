@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIGNUP-FORM</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+        <div class="container mt-5 p-5 ">
+            <div class="row">
+                <div class="col text-center ">
+                </div>
+            </div>
+            <div class="row">            
+                <div class="col">
+                    <h1 class="heading text-center ">SIGN-UP-FORM</h1>
+                    <form class="row g-3">
+                        <div class="col-md-6">
+                        <label for="inputZip" class="form-label">First Name</label>
+                        <input type="text" class="form-control" id="inputFirstName">
+                    </div><div class="col-md-6">
+                        <label for="inputZip" class="form-label">Last Name</label>
+                        <input type="text" class="form-control" id="inputLastName">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="inputEmail4" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="inputEmail">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="inputPassword4" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="inputPassword">
+                    </div>
+                    <div class="col-12">
+                        <label for="inputAddress" class="form-label">Address</label>
+                        <input type="text" class="form-control" id="inputAddress" placeholder="1234 Main St">
+                    </div>                    
+                    <div class="col-md-6">
+                        <label for="inputCity" class="form-label">City</label>
+                        <input type="text" class="form-control" id="inputCity">
+                    </div>
+                    <!-- <div class="col-md-4">
+                        <label for="inputState" class="form-label">State</label>
+                        <select id="inputState" class="form-select">
+                            <option selected>Choose...</option>
+                            <option>Sind</option>
+                            <option>Punjab</option>
+                            <option>Balochistan</option>
+                        </select>
+                    </div> -->
+                    <div class="col-md-2">
+                        <label for="inputZip" class="form-label">Zip</label>
+                        <input type="text" class="form-control" id="inputZip">
+                    </div>
+                    <!-- <div class="col-12">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="gridCheck">
+                            <label class="form-check-label" for="gridCheck">
+                                Check me out
+                            </label>
+                        </div>
+                    </div> -->
+                    <div class="col-12">
+                        <button id="submitbtn" type="submit" class="btn btn-primary">Sign in</button>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+        <hr>
+        <div class="row my-5" >
+            
+            <div class="col-6">
+                <p>FIRST NAME :</p><p id="showFirstName" class="showdata"></p>
+            </div>
+            <div class="col-6">
+                <p>FIRST NAME :</p><p id="showLastName" class="showdata"></p>
+            </div>
+            <div class="col-6">
+                <p>EMAIL :</p><p id="showEmail" class="showdata"></p>
+            </div>
+            <div class="col-6">
+                <p>Address :</p> <p id="showAddress" class="showdata"></p>
+            </div>
+            <div class="col-6">
+                <p>City :</p><p id="showCity" class="showdata"></p>
+            </div>
+            <!-- <div class="col-6">
+                <p>State :</p><p class="showState"></p>
+            </div> -->
+            <div class="col-6">
+                <p>Zip Code :</p><p id="showZip" class="showdata"></p>
+            </div>
+
+            
+        </div>
+    </div>
+
+</body>
+
+</html>
